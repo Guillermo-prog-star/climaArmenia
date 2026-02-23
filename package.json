@@ -1,0 +1,35 @@
+{
+  "name": "integrity-family-shop",
+  "version": "1.0.0",
+  "description": "Tienda de bienestar familiar — Integrity Family. Proyecto SENA ADSO.",
+  "main": "js/cart-logic.js",
+  "scripts": {
+    "test": "jest",
+    "coverage": "jest --coverage",
+    "test:watch": "jest --watch"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": ["**/tests/**/*.test.js"],
+    "collectCoverageFrom": [
+      "js/cart-logic.js"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "functions": 90,
+        "lines": 90,
+        "statements": 90,
+        "branches": 80
+      }
+    },
+    "coverageReporters": ["text", "lcov", "html"],
+    "coverageDirectory": "coverage"
+  },
+  "keywords": ["carrito", "sena", "adso", "integrity-family", "bienestar"],
+  "author": "SENA ADSO — Integrity Family Team",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jsdom": "^24.1.0"
+  }
+}
